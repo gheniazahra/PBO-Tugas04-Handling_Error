@@ -1,6 +1,6 @@
 class Vehicle:
     def __init__(self, brand, model):
-        # PERBAIKAN UNTUK POIN 3: VALIDASI TEKS
+        # PERBAIKAN UNTUK POIN 4: VALIDASI TEKS
         '''BRAND DAN MODEL TIDAK BOLEH BERUPA STRING ATAU KOSONG'''
         if type(brand) is not str or not brand.strip(): 
             raise ValueError("Brand tidak boleh kosong dan harus berupa teks!")
